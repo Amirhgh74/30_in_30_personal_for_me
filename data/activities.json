@@ -1,0 +1,1084 @@
+{
+  "version": 1,
+  "activities": [
+    {
+      "id": 1,
+      "title": "Christmas market stroll",
+      "category": "event",
+      "pinned": "first",
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-01-03"
+        ]
+      ],
+      "intro": "Hot drinks, wooden chalets and the first frame of your 30th year.",
+      "when": "Open now until January 3, 2027. Evenings are prettiest, when the lights are on.",
+      "where": {
+        "name": "Le Grand Marché de Noël, Place des Festivals",
+        "address": "1499 rue Jeanne-Mance, Montréal (Place-des-Arts metro)",
+        "mapsQuery": "Place des Festivals, 1499 rue Jeanne-Mance, Montréal"
+      },
+      "tickets": "None. Entry is free.",
+      "cost": "Free entry. Bring a little for a hot drink and a treat.",
+      "howTo": [
+        "Go after dark so the market is lit up.",
+        "Walk the chalets, pick one hot drink each.",
+        "Find a spot you both like and remember it. You will come back here for frame 30."
+      ],
+      "bring": [
+        "Warm gloves",
+        "A few dollars for drinks"
+      ],
+      "tips": [
+        "Remember exactly where the photo is taken. The last frame recreates it a year from now."
+      ],
+      "photoIdea": "The two of you with your hot drinks under the market lights.",
+      "links": [
+        {
+          "label": "Market listing",
+          "url": "https://sortirauquebec.com/en/listing/christmas-and-holiday-markets/grand-marche-de-noel-de-montreal/"
+        }
+      ],
+      "verify": null
+    },
+    {
+      "id": 2,
+      "title": "Movie and order-in night",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "The easiest one on the list, on purpose.",
+      "when": "Any night you both want to stay in.",
+      "where": {
+        "name": "Home",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "About $40–60 for the food.",
+      "howTo": [
+        "One of you picks the movie, the other picks the food. No vetoes.",
+        "Blankets, lights low, phones in another room."
+      ],
+      "bring": [],
+      "tips": [
+        "Pick something neither of you has seen."
+      ],
+      "photoIdea": "Your blanket fort, the screen glowing behind you.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 3,
+      "title": "Skating at Beaver Lake",
+      "category": "event",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-12",
+          "2027-03-08"
+        ]
+      ],
+      "intro": "Laps on the mountain, then hot chocolate.",
+      "when": "The refrigerated rink usually runs from mid-December to early March. Check that it's open before you go.",
+      "where": {
+        "name": "Lac aux Castors, Mount Royal Park",
+        "address": "Beaver Lake Pavilion, Mount Royal Park",
+        "mapsQuery": "Lac aux Castors, Montréal"
+      },
+      "tickets": "None.",
+      "cost": "Free. Skate rental is extra if you don't have skates.",
+      "howTo": [
+        "Check the rink is open the same day.",
+        "Skate, warm up in the pavilion, skate again."
+      ],
+      "bring": [
+        "Skates or money for rental",
+        "Warm layers"
+      ],
+      "tips": [
+        "Late afternoon light on the mountain is beautiful."
+      ],
+      "photoIdea": "Holding hands on the ice.",
+      "links": [
+        {
+          "label": "Rink listing",
+          "url": "https://www.bonjourquebec.com/fr-fr/repertoire/quoi-faire/patinoire-refrigeree-du-lac-aux-castors/2brn"
+        }
+      ],
+      "verify": "2026–27 rink dates were listed as Dec 12 – Mar 8, 'to confirm'."
+    },
+    {
+      "id": 4,
+      "title": "1,000-piece jigsaw weekend",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-04-15"
+        ],
+        [
+          "2027-10-15",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "One puzzle, one table, one weekend.",
+      "when": "A cold weekend at home.",
+      "where": {
+        "name": "Home",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "About $25 for the puzzle.",
+      "howTo": [
+        "Buy a 1,000-piece puzzle of a place you both love.",
+        "Edges first. Then argue about the sky."
+      ],
+      "bring": [],
+      "tips": [
+        "Leave it on the table all weekend so you keep coming back to it."
+      ],
+      "photoIdea": "Both hands placing the very last piece.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 5,
+      "title": "Bota Bota floating spa",
+      "category": "special",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "Hot baths and saunas on a boat in the Old Port.",
+      "when": "Open year-round, Mon–Thu 10am–10pm, Fri–Sun 9am–10pm. Go on a Thursday (see tips).",
+      "where": {
+        "name": "Bota Bota, spa-sur-l'eau",
+        "address": "Old Port of Montréal, McGill entrance, corner of de la Commune and McGill",
+        "mapsQuery": "Bota Bota spa-sur-l'eau, Montréal"
+      },
+      "tickets": "Book a time slot online. Ages 18+.",
+      "cost": "2 hours: $70–90 per person. 4 hours: $80–100 per person. Plus tax; price depends on the date. $10 off Fri–Sun after 5pm.",
+      "howTo": [
+        "Book a slot on the website.",
+        "Arrive a bit early, change, and follow the hot–cold–rest circuit."
+      ],
+      "bring": [
+        "Swimsuit",
+        "Sandals (required, not provided)",
+        "A bag for your wet swimsuit"
+      ],
+      "tips": [
+        "Phones are not allowed on board except on Reconnexion Thursdays. Book a Thursday, or take the photo on the quay outside."
+      ],
+      "photoIdea": "Robes on, the river behind you.",
+      "links": [
+        {
+          "label": "Prices and booking",
+          "url": "https://botabota.ca/en/prices/"
+        }
+      ],
+      "verify": "Prices from the official page, checked Nov 2026."
+    },
+    {
+      "id": 6,
+      "title": "Quebec City for Carnaval",
+      "category": "special",
+      "pinned": "trip",
+      "windows": [
+        [
+          "2027-02-05",
+          "2027-02-14"
+        ]
+      ],
+      "intro": "Pack a bag. Three or four days in Quebec City during Carnaval.",
+      "when": "Carnaval runs February 5–14, 2027. Night parades are listed for Saturday Feb 6 and Saturday Feb 13 (times to reconfirm).",
+      "where": {
+        "name": "Quebec City",
+        "address": "About 3 hours from Montréal by car or train",
+        "mapsQuery": "Carnaval de Québec"
+      },
+      "tickets": "Recent editions required the Carnaval effigy (pass) for official sites, ages 13+. The 2027 price wasn't published yet.",
+      "cost": "Hotel, transport, food, effigy.",
+      "howTo": [
+        "Ask GIVER_NAME for the dates; the trip is planned.",
+        "Visit the ice palace, catch a night parade, walk Old Québec in the snow."
+      ],
+      "bring": [
+        "Your warmest layers",
+        "Boots with grip",
+        "Hand warmers"
+      ],
+      "tips": [
+        "Old Québec is beautiful at blue hour, right after sunset."
+      ],
+      "photoIdea": "The two of you in front of the ice palace.",
+      "links": [
+        {
+          "label": "Carnaval de Québec",
+          "url": "https://carnaval.qc.ca/en/"
+        }
+      ],
+      "verify": "Confirm parade times and effigy price in January 2027. Book the hotel early."
+    },
+    {
+      "id": 7,
+      "title": "Bake a layer cake from scratch",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "A real layer cake, made by the two of you.",
+      "when": "Any afternoon at home.",
+      "where": {
+        "name": "Home",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "About $20 in ingredients.",
+      "howTo": [
+        "Pick a recipe neither of you has made before.",
+        "Bake the layers, let them cool fully, then decorate.",
+        "Decorating badly is allowed. Encouraged, even."
+      ],
+      "bring": [],
+      "tips": [
+        "Cool the layers completely before frosting, or it slides."
+      ],
+      "photoIdea": "The finished cake, flour on at least one face.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 8,
+      "title": "Montréal en Lumière night out",
+      "category": "event",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-02-18",
+          "2027-02-28"
+        ]
+      ],
+      "intro": "Light installations, food stalls and a skating loop downtown.",
+      "when": "February 18–28, 2027. Go after dark.",
+      "where": {
+        "name": "Quartier des Spectacles",
+        "address": "Place des Festivals and around, downtown (Place-des-Arts metro)",
+        "mapsQuery": "Place des Festivals, Montréal"
+      },
+      "tickets": "None for the outdoor site.",
+      "cost": "Outdoor site free. Food and shows extra.",
+      "howTo": [
+        "Go after dark.",
+        "Walk the outdoor site, grab something warm to eat, try the skating loop."
+      ],
+      "bring": [
+        "Warm layers"
+      ],
+      "tips": [
+        "Check the program for a free outdoor show that night."
+      ],
+      "photoIdea": "The two of you lit up by one of the installations.",
+      "links": [
+        {
+          "label": "Montréal en Lumière",
+          "url": "https://montrealenlumiere.com"
+        }
+      ],
+      "verify": "Dates confirmed for 2027."
+    },
+    {
+      "id": 9,
+      "title": "Butterflies Go Free",
+      "category": "event",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-02-20",
+          "2027-04-25"
+        ]
+      ],
+      "intro": "Thousands of butterflies flying free in the big greenhouse.",
+      "when": "Usually mid-February to late April. Sunny mornings are best: butterflies are most active then.",
+      "where": {
+        "name": "Jardin botanique de Montréal",
+        "address": "4101 rue Sherbrooke Est (Pie-IX metro)",
+        "mapsQuery": "Jardin botanique de Montréal, 4101 rue Sherbrooke Est"
+      },
+      "tickets": "Buy timed tickets online in advance.",
+      "cost": "2026 price: $25.50 adult, $18.50 for Montreal-area residents.",
+      "howTo": [
+        "Buy timed tickets for a morning slot.",
+        "Wear something bright: butterflies sometimes land on you."
+      ],
+      "bring": [],
+      "tips": [
+        "Your ticket usually also covers the other greenhouses, so plan a slow visit."
+      ],
+      "photoIdea": "A butterfly on one of you.",
+      "links": [
+        {
+          "label": "Espace pour la vie",
+          "url": "https://espacepourlavie.ca"
+        }
+      ],
+      "verify": "2027 dates not announced as of Nov 2026. Update the window when they are."
+    },
+    {
+      "id": 10,
+      "title": "Tech-free Sunday",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "A whole day with the phones in a drawer.",
+      "when": "Any Sunday.",
+      "where": {
+        "name": "Home and wherever you wander",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "Free.",
+      "howTo": [
+        "Both phones go in a drawer when you wake up.",
+        "Walk, cook, read, nap. No screens until dinner is over."
+      ],
+      "bring": [
+        "A real camera for the photo"
+      ],
+      "tips": [
+        "Plan the day loosely the night before so nobody reaches for a phone to decide."
+      ],
+      "photoIdea": "Taken on a real camera: whatever the best moment of the day was.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 11,
+      "title": "Planetarium show",
+      "category": "event",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "Lie back under a dome full of stars.",
+      "when": "Year-round. Show times vary by season.",
+      "where": {
+        "name": "Planétarium Rio Tinto Alcan",
+        "address": "Olympic Park, next to the Biodôme (Viau metro)",
+        "mapsQuery": "Planétarium Rio Tinto Alcan, Montréal"
+      },
+      "tickets": "Buy show tickets online.",
+      "cost": "2026 price: $25.50 adult, $18.50 for Montreal-area residents.",
+      "howTo": [
+        "Pick one of the shows in either dome.",
+        "Arrive early to walk the free exhibition first."
+      ],
+      "bring": [],
+      "tips": [],
+      "photoIdea": "The two of you outside the silver cones.",
+      "links": [
+        {
+          "label": "Espace pour la vie",
+          "url": "https://espacepourlavie.ca"
+        }
+      ],
+      "verify": null
+    },
+    {
+      "id": 12,
+      "title": "Plant a herb pot together",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-04-15",
+          "2027-06-30"
+        ]
+      ],
+      "intro": "Something you grow together through the year.",
+      "when": "A spring weekend.",
+      "where": {
+        "name": "Home",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "About $30 for a pot, soil and plants.",
+      "howTo": [
+        "Get a pot, potting soil and small basil, mint and parsley plants.",
+        "Plant them, water, find a sunny spot."
+      ],
+      "bring": [],
+      "tips": [
+        "Take the photo from a spot you can find again; a few months later, take the same photo."
+      ],
+      "photoIdea": "Dirty hands, fresh pot.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 13,
+      "title": "Sunrise coffee at the lookout",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-04-15",
+          "2027-10-15"
+        ]
+      ],
+      "intro": "A thermos, two cups, and first light over the city.",
+      "when": "Any clear morning. Check the sunrise time the night before.",
+      "where": {
+        "name": "Kondiaronk Belvedere, Mount Royal",
+        "address": "In front of the Mount Royal Chalet",
+        "mapsQuery": "Kondiaronk Belvedere, Montréal"
+      },
+      "tickets": null,
+      "cost": "Free.",
+      "howTo": [
+        "Fill a thermos the night before (or at 5am, bravely).",
+        "Get there 20 minutes before sunrise."
+      ],
+      "bring": [
+        "Thermos and two cups",
+        "A layer: mornings are cold up there"
+      ],
+      "tips": [
+        "The light changes fast. Start shooting before the sun comes up."
+      ],
+      "photoIdea": "Two cups and the skyline turning gold.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 14,
+      "title": "Recreate an old photo of you two",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "Same pose, years later.",
+      "when": "Any day.",
+      "where": {
+        "name": "Home, or where the original was taken",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "Free.",
+      "howTo": [
+        "Pick a photo from your early days together.",
+        "Match the pose, the angle, the outfit if you still have it."
+      ],
+      "bring": [
+        "The original photo"
+      ],
+      "tips": [
+        "Upload a side-by-side of old and new as the frame."
+      ],
+      "photoIdea": "Old and new, side by side.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 15,
+      "title": "Hands-on class (pick one)",
+      "category": "special",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "Learn something new together. You choose what.",
+      "when": "Any time. Book a dated class.",
+      "where": {
+        "name": "Depends on what you pick",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": "Book a spot in advance.",
+      "cost": "$75–110 per person, depending on the class.",
+      "howTo": [
+        "Choose one: (a) pottery wheel intro at Tendre Atelier, 5000 rue D'Iberville, $75 per person; (b) cooking class at Ateliers & Saveurs, 444 rue Saint-François-Xavier, about $105–110 per person, public classes in French; (c) any other class you both want to try.",
+        "Book it."
+      ],
+      "bring": [],
+      "tips": [
+        "Pottery pieces are fired later, so picking them up is a small bonus outing."
+      ],
+      "photoIdea": "Your hands mid-making, or whatever you made.",
+      "links": [
+        {
+          "label": "Pottery (Tendre Atelier)",
+          "url": "https://quoifaire.com/en/montreal/events/cours-de-poterie-tendre-atelier"
+        },
+        {
+          "label": "Cooking (Ateliers & Saveurs)",
+          "url": "https://www.ateliersetsaveurs.com/en/agenda/cooking-classes"
+        }
+      ],
+      "verify": null
+    },
+    {
+      "id": 16,
+      "title": "Kayak or paddleboard afternoon",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-06-01",
+          "2027-09-15"
+        ]
+      ],
+      "intro": "Rent a boat or a board and paddle side by side.",
+      "when": "A calm, warm afternoon.",
+      "where": {
+        "name": "Your choice",
+        "address": "For example the Lachine Canal or Parc Jean-Drapeau",
+        "mapsQuery": null
+      },
+      "tickets": "Rent on the spot or book ahead on a busy weekend.",
+      "cost": "Rental fee, usually by the hour.",
+      "howTo": [
+        "Pick a calm spot and a rental place.",
+        "No lesson needed for a gentle paddle."
+      ],
+      "bring": [
+        "Sunscreen",
+        "Water",
+        "Clothes that can get wet",
+        "A waterproof pouch for the phone"
+      ],
+      "tips": [
+        "Take the photo on the dock if you don't trust the phone on the water."
+      ],
+      "photoIdea": "Both of you on the water.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 17,
+      "title": "Jet boat through the Lachine Rapids",
+      "category": "event",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-06-01",
+          "2027-09-15"
+        ]
+      ],
+      "intro": "One hour on the St. Lawrence, half of it in the rapids. You will get soaked.",
+      "when": "Summer season.",
+      "where": {
+        "name": "Saute-Moutons Jet Boating",
+        "address": "Clock Tower Quay, Old Port",
+        "mapsQuery": "Saute-Moutons, Quai de l'Horloge, Montréal"
+      },
+      "tickets": "Book a departure in advance.",
+      "cost": "About $64–69 per adult (2026).",
+      "howTo": [
+        "Book a departure.",
+        "Arrive 45 minutes early for the briefing."
+      ],
+      "bring": [
+        "Swimsuit",
+        "A full change of clothes"
+      ],
+      "tips": [
+        "Lockers, ponchos and life jackets are included. Front seats get the wildest ride."
+      ],
+      "photoIdea": "Drenched, before and after.",
+      "links": [
+        {
+          "label": "Saute-Moutons",
+          "url": "https://www.mtl.org/en/what-to-do/sport-activities/saute-moutons-jet-boating"
+        }
+      ],
+      "verify": "Confirm 2027 prices."
+    },
+    {
+      "id": 18,
+      "title": "Picnic in Parc La Fontaine",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-05-15",
+          "2027-09-30"
+        ]
+      ],
+      "intro": "A blanket, a basket, and a surprise.",
+      "when": "A warm evening.",
+      "where": {
+        "name": "Parc La Fontaine",
+        "address": "Plateau-Mont-Royal (Sherbrooke metro)",
+        "mapsQuery": "Parc La Fontaine, Montréal"
+      },
+      "tickets": null,
+      "cost": "About $30 in food.",
+      "howTo": [
+        "Each of you brings one surprise food for the other.",
+        "Pick a spot near the pond."
+      ],
+      "bring": [
+        "Blanket",
+        "Something to drink"
+      ],
+      "tips": [],
+      "photoIdea": "The spread on the blanket, both of you in it.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 19,
+      "title": "Fireworks night",
+      "category": "event",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-07-01",
+          "2027-08-05"
+        ]
+      ],
+      "intro": "The international fireworks competition over the river.",
+      "when": "July 1 – August 5, 2027 (program to come). Shows start at 10pm on show nights.",
+      "where": {
+        "name": "La Ronde, or free from the Old Port",
+        "address": "La Ronde: 22 chemin Macdonald, Île Sainte-Hélène (Jean-Drapeau metro)",
+        "mapsQuery": "La Ronde, Montréal"
+      },
+      "tickets": "Paid seats at La Ronde, or watch free from the Old Port side.",
+      "cost": "Free from the Old Port. La Ronde seat prices for 2027 to come.",
+      "howTo": [
+        "Check the program and pick a night.",
+        "Get to your spot an hour early."
+      ],
+      "bring": [
+        "Something to sit on",
+        "A light jacket"
+      ],
+      "tips": [
+        "The Clock Tower Quay is a popular free viewing spot."
+      ],
+      "photoIdea": "Silhouettes against the fireworks.",
+      "links": [
+        {
+          "label": "La Ronde fireworks",
+          "url": "https://www.sixflags.com/laronde/events/linternational-des-feux"
+        }
+      ],
+      "verify": "2027 program and dates (listed Jul 1 – Aug 5) not final as of Nov 2026."
+    },
+    {
+      "id": 20,
+      "title": "Bike the Lachine Canal",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-04-15",
+          "2027-10-31"
+        ]
+      ],
+      "intro": "Ride to the market, eat, ride back.",
+      "when": "Any nice day in bike season.",
+      "where": {
+        "name": "Lachine Canal bike path",
+        "address": "From the Old Port to Atwater Market",
+        "mapsQuery": "Marché Atwater, Montréal"
+      },
+      "tickets": null,
+      "cost": "Your own bikes, or BIXI: $1.60 to unlock plus a per-minute rate (2026).",
+      "howTo": [
+        "Start at the Old Port end of the canal.",
+        "Ride to Atwater Market, pick up lunch, eat by the water, ride back."
+      ],
+      "bring": [
+        "Water"
+      ],
+      "tips": [],
+      "photoIdea": "Bikes parked, lunch in hand, canal behind you.",
+      "links": [
+        {
+          "label": "BIXI",
+          "url": "https://bixi.com/en/"
+        }
+      ],
+      "verify": null
+    },
+    {
+      "id": 21,
+      "title": "Make ice cream at home",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-05-01",
+          "2027-09-30"
+        ]
+      ],
+      "intro": "No machine needed. Each of you invents a flavour.",
+      "when": "A hot day.",
+      "where": {
+        "name": "Home",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "About $15.",
+      "howTo": [
+        "Whip 2 cups of cold heavy cream to stiff peaks.",
+        "Fold in one can of sweetened condensed milk.",
+        "Split it in two: each of you adds a secret flavour.",
+        "Freeze at least 6 hours."
+      ],
+      "bring": [],
+      "tips": [
+        "Swap flavours blind and guess what's in the other's."
+      ],
+      "photoIdea": "Two bowls, two flavours, two spoons.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 22,
+      "title": "Museum date on a Wednesday night",
+      "category": "event",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "Art after hours, at half price.",
+      "when": "Wednesdays, 5–9pm. Only selected exhibitions are open then.",
+      "where": {
+        "name": "Montreal Museum of Fine Arts",
+        "address": "1380 rue Sherbrooke Ouest (Guy-Concordia or Peel metro)",
+        "mapsQuery": "Montreal Museum of Fine Arts, 1380 Sherbrooke Ouest"
+      },
+      "tickets": "Buy online or at the door.",
+      "cost": "$16 per person (ages 26+) on Wednesday evenings.",
+      "howTo": [
+        "Check what's showing on Wednesday nights.",
+        "Each of you picks your favourite piece and tells the other why."
+      ],
+      "bring": [],
+      "tips": [
+        "Grab dinner nearby after."
+      ],
+      "photoIdea": "The two of you next to the piece you both liked.",
+      "links": [
+        {
+          "label": "Hours and admission",
+          "url": "https://mbam.qc.ca/en/information/hours-and-admission"
+        }
+      ],
+      "verify": null
+    },
+    {
+      "id": 23,
+      "title": "Gardens of Light",
+      "category": "event",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-09-03",
+          "2027-10-31"
+        ]
+      ],
+      "intro": "The Botanical Garden lit up at night.",
+      "when": "In 2026 it ran September 3 – November 1. Evenings only, timed entry.",
+      "where": {
+        "name": "Jardin botanique de Montréal",
+        "address": "4101 rue Sherbrooke Est (Pie-IX metro)",
+        "mapsQuery": "Jardin botanique de Montréal, 4101 rue Sherbrooke Est"
+      },
+      "tickets": "Timed tickets online. 2026 sold out, so book early.",
+      "cost": "About $24 per adult (last published price).",
+      "howTo": [
+        "Book a timed evening slot.",
+        "Your ticket also covers the garden by day, so you can go early and stay."
+      ],
+      "bring": [
+        "A light jacket"
+      ],
+      "tips": [],
+      "photoIdea": "Lanterns all around you.",
+      "links": [
+        {
+          "label": "Espace pour la vie",
+          "url": "https://espacepourlavie.ca"
+        }
+      ],
+      "verify": "2027 dates not announced. 2026 tickets went on sale around late August."
+    },
+    {
+      "id": 24,
+      "title": "Go for a hike",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-05-01",
+          "2027-10-31"
+        ]
+      ],
+      "intro": "Any trail you two choose.",
+      "when": "Any good day. Fall colours usually peak early to mid October.",
+      "where": {
+        "name": "Your choice",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "Free (maybe park entry).",
+      "howTo": [
+        "Pick a trail together.",
+        "Pack lunch, go early."
+      ],
+      "bring": [
+        "Water",
+        "Snacks",
+        "Good shoes"
+      ],
+      "tips": [],
+      "photoIdea": "The view at the top.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 25,
+      "title": "Thrift-store outfit challenge",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "You dress each other. Then you go out like that.",
+      "when": "Any afternoon.",
+      "where": {
+        "name": "Any thrift store",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "About $40, plus dinner.",
+      "howTo": [
+        "$20 each, 30 minutes.",
+        "Each picks a complete outfit for the other.",
+        "Wear them out to dinner that night. No changing."
+      ],
+      "bring": [],
+      "tips": [],
+      "photoIdea": "Full-length, both outfits, straight faces if you can manage.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 26,
+      "title": "Canadiens game",
+      "category": "event",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-04-10"
+        ],
+        [
+          "2027-10-10",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "A night at the Bell Centre.",
+      "when": "During the hockey season (October to April).",
+      "where": {
+        "name": "Bell Centre",
+        "address": "1909 avenue des Canadiens-de-Montréal (Lucien-L'Allier or Bonaventure metro)",
+        "mapsQuery": "Bell Centre, Montréal"
+      },
+      "tickets": "Buy through the team's official site or a resale site.",
+      "cost": "Often about $80–200+ per seat on resale; varies a lot by game.",
+      "howTo": [
+        "Pick a game. Weeknight games against non-rivals are cheapest.",
+        "Get there early for the pre-game show."
+      ],
+      "bring": [
+        "Something red"
+      ],
+      "tips": [],
+      "photoIdea": "The two of you with the ice behind you.",
+      "links": [
+        {
+          "label": "Canadiens",
+          "url": "https://www.nhl.com/canadiens"
+        }
+      ],
+      "verify": "2027–28 schedule comes out in summer 2027."
+    },
+    {
+      "id": 27,
+      "title": "Karaoke night",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2026-12-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "Each of you picks three songs the other has to sing.",
+      "when": "Any night.",
+      "where": {
+        "name": "Home or a private karaoke room",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "Free at home with a YouTube karaoke playlist.",
+      "howTo": [
+        "Each of you writes down three songs for the other.",
+        "Reveal them one at a time. No skipping."
+      ],
+      "bring": [],
+      "tips": [],
+      "photoIdea": "Mid-song, microphone (or hairbrush) in hand.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 28,
+      "title": "First snowfall walk",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-11-01",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "When the first real snow falls, drop everything and go outside.",
+      "when": "The first proper snowfall of the season.",
+      "where": {
+        "name": "Anywhere",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "Free.",
+      "howTo": [
+        "When it starts snowing properly, go. Whatever you were doing can wait."
+      ],
+      "bring": [
+        "Boots",
+        "Hot chocolate after"
+      ],
+      "tips": [],
+      "photoIdea": "Snow in your hair.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 29,
+      "title": "Build a gingerbread house",
+      "category": "just-us",
+      "pinned": null,
+      "windows": [
+        [
+          "2027-11-15",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "One house, two decorators, no peeking.",
+      "when": "Any evening in the holiday season.",
+      "where": {
+        "name": "Home",
+        "address": null,
+        "mapsQuery": null
+      },
+      "tickets": null,
+      "cost": "About $20 for a kit.",
+      "howTo": [
+        "Build the house from a kit or from scratch.",
+        "Each of you decorates one side without looking at the other's.",
+        "Turn it around for the reveal."
+      ],
+      "bring": [],
+      "tips": [
+        "Let the icing set before you decorate."
+      ],
+      "photoIdea": "The house, and your two sides.",
+      "links": [],
+      "verify": null
+    },
+    {
+      "id": 30,
+      "title": "Back to the Christmas market",
+      "category": "event",
+      "pinned": "last",
+      "windows": [
+        [
+          "2027-11-15",
+          "2027-12-31"
+        ]
+      ],
+      "intro": "One year later. Same place as frame one.",
+      "when": "The market usually opens in mid-November and runs into early January.",
+      "where": {
+        "name": "Le Grand Marché de Noël, Place des Festivals",
+        "address": "1499 rue Jeanne-Mance, Montréal (Place-des-Arts metro)",
+        "mapsQuery": "Place des Festivals, 1499 rue Jeanne-Mance, Montréal"
+      },
+      "tickets": "None.",
+      "cost": "Free entry.",
+      "howTo": [
+        "Find the exact spot from frame one.",
+        "Same drinks, same pose."
+      ],
+      "bring": [
+        "Frame one on your phone, to match it"
+      ],
+      "tips": [],
+      "photoIdea": "Frame one, recreated.",
+      "links": [],
+      "verify": "2027 market dates not announced as of Nov 2026."
+    }
+  ]
+}

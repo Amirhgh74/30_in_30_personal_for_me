@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>30 in 30</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="One shared activity at a time, through your 30th year." />
+
+    <meta name="theme-color" content="#FBF7F2" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0B1F26" media="(prefers-color-scheme: dark)" />
+
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./assets/favicon-32.png" sizes="32x32" />
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="30 in 30" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <link rel="stylesheet" href="./css/app.css" />
+  </head>
+  <body>
+    <!-- The install gate. Shown until the app runs from the home screen. -->
+    <section id="install-gate" class="install-gate" hidden>
+      <img class="install-logo" src="./assets/logo-wordmark.svg" alt="30 in 30" />
+      <p class="install-line" id="install-line"></p>
+      <div class="install-steps" id="install-steps"></div>
+      <div class="install-actions" id="install-actions"></div>
+    </section>
+
+    <!-- Her app. -->
+    <div id="app" class="app" hidden>
+      <header class="header">
+        <button
+          id="logo-button"
+          class="logo-button"
+          type="button"
+          aria-label="30 in 30"
+        >
+          <img class="logo" src="./assets/logo-wordmark.svg" alt="30 in 30" />
+        </button>
+      </header>
+
+      <nav class="tabs" role="tablist" aria-label="Sections">
+        <button id="tab-next" class="tab is-active" type="button" role="tab" aria-selected="true">
+          Next
+        </button>
+        <button id="tab-history" class="tab" type="button" role="tab" aria-selected="false">
+          History
+        </button>
+      </nav>
+
+      <main id="screen" class="screen" tabindex="-1"></main>
+
+      <div id="action-bar" class="action-bar" hidden>
+        <button id="action-button" class="button-primary" type="button"></button>
+      </div>
+    </div>
+
+    <!-- Overlays, filled in by app.js. -->
+    <div id="overlay" class="overlay" hidden></div>
+
+    <input id="file-input" class="visually-hidden" type="file" accept="image/*" />
+
+    <noscript>
+      <p style="padding: 24px; font-family: system-ui">
+        30 in 30 needs JavaScript. Please enable it and reopen the app.
+      </p>
+    </noscript>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>

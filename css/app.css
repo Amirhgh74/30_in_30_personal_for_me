@@ -1,0 +1,905 @@
+/* 30 in 30 — phone first, 360–430 px portrait, centered at up to 480 px on a
+   desktop. Everything self-hosted so the app works with no connection. */
+
+/* ------------------------------------------------------------------ fonts */
+
+@font-face {
+  font-family: "Fraunces";
+  src: url("../fonts/fraunces-variable.woff2") format("woff2-variations");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-variable.woff2") format("woff2-variations");
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ----------------------------------------------------------------- tokens */
+
+:root {
+  --primary: #00cec8;
+  --primary-ink: #007a77;
+  --accent: #ff6b57;
+  --ink: #0e2a33;
+  --bg: #fbf7f2;
+  --surface: #ffffff;
+  --muted: #5b6e73;
+  --line: #e6e1da;
+
+  --radius-card: 20px;
+  --radius-pill: 999px;
+  --gutter: 16px;
+  --action-bar-height: 56px;
+
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --fade: 220ms;
+  --fade-slow: 320ms;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #00cec8;
+    --primary-ink: #33dcd7;
+    --accent: #ff7d6b;
+    --ink: #eaf6f6;
+    --bg: #0b1f26;
+    --surface: #12303a;
+    --muted: #9db4b8;
+    --line: #24434d;
+  }
+}
+
+/* ------------------------------------------------------------------- base */
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-y: contain;
+}
+
+/* Several elements below set `display`, which would otherwise beat the
+   `hidden` attribute's UA rule and leave invisible overlays on top. */
+[hidden] {
+  display: none !important;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding-left: 1.25em;
+}
+
+li + li {
+  margin-top: 6px;
+}
+
+a {
+  color: var(--primary-ink);
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  border: 0;
+}
+
+/* ------------------------------------------------------------------ shell */
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  padding: calc(env(safe-area-inset-top) + 14px) var(--gutter) 6px;
+}
+
+.logo-button {
+  background: none;
+  border: 0;
+  padding: 4px 8px;
+  line-height: 0;
+}
+
+.logo {
+  height: 28px;
+  width: auto;
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin: 6px auto 4px;
+  padding: 4px;
+  background: color-mix(in srgb, var(--line) 55%, transparent);
+  border-radius: var(--radius-pill);
+}
+
+.tab {
+  min-width: 108px;
+  padding: 9px 20px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 500;
+  transition: background var(--fade), color var(--fade);
+}
+
+.tab.is-active {
+  background: var(--primary);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.screen {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 8px var(--gutter) calc(var(--action-bar-height) + 48px + env(safe-area-inset-bottom));
+  outline: none;
+}
+
+.screen.is-flush {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.screen.is-centered {
+  justify-content: center;
+  text-align: center;
+}
+
+/* -------------------------------------------------------------- action bar */
+
+.action-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  padding: 24px var(--gutter) calc(12px + env(safe-area-inset-bottom));
+  /* Content scrolls under the button through a soft fade of the page colour. */
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--bg) 0%, transparent),
+    color-mix(in srgb, var(--bg) 85%, transparent) 38%,
+    var(--bg) 70%
+  );
+  pointer-events: none;
+}
+
+.action-bar > * {
+  pointer-events: auto;
+}
+
+.button-primary {
+  width: 100%;
+  max-width: calc(480px - 2 * var(--gutter));
+  height: var(--action-bar-height);
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--primary);
+  /* Never white on --primary: --ink keeps contrast around 7.6:1. */
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 700;
+  transition: transform var(--fade), opacity var(--fade);
+}
+
+.button-primary:active {
+  transform: scale(0.98);
+}
+
+.button-primary[disabled] {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.button-text {
+  border: 0;
+  background: none;
+  padding: 14px 20px;
+  color: var(--primary-ink);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.button-outline {
+  display: inline-block;
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  padding: 10px 18px;
+  color: var(--primary-ink);
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* ------------------------------------------------------- next tab states */
+
+.phrase {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(30px, 9vw, 36px);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.frame-counter {
+  margin-top: 18px;
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.locked-date {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.state-note {
+  font-size: 17px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.finale-title {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 40px;
+  color: var(--primary-ink);
+}
+
+.finale-line {
+  margin-top: 12px;
+  font-size: 18px;
+}
+
+.animate-rise {
+  animation: rise var(--fade-slow) ease-out both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ----------------------------------------------------------------- plan */
+
+.plan {
+  animation: reveal-card 600ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+@keyframes reveal-card {
+  from {
+    opacity: 0;
+    transform: translateY(26px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.plan-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.chip {
+  display: inline-block;
+  border-radius: var(--radius-pill);
+  padding: 5px 12px;
+  background: color-mix(in srgb, var(--primary) 22%, var(--surface));
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.chip.is-special {
+  background: color-mix(in srgb, var(--accent) 26%, var(--surface));
+}
+
+.plan-title {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: clamp(26px, 7.5vw, 30px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.plan-intro {
+  margin-top: 10px;
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.card {
+  margin-top: 16px;
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 16px;
+}
+
+.card .label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.card p + p {
+  margin-top: 8px;
+}
+
+.where-name {
+  font-weight: 700;
+}
+
+.where-address {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.maps-link {
+  margin-top: 12px;
+}
+
+.note {
+  margin-top: 16px;
+  border-radius: var(--radius-card);
+  padding: 16px;
+  background: color-mix(in srgb, var(--primary) 14%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--primary) 32%, var(--line));
+}
+
+.note-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.note-head .label {
+  margin: 0;
+  color: var(--primary-ink);
+}
+
+.note svg {
+  flex: none;
+  color: var(--primary-ink);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* The two ways out of a plan, under everything else. */
+.plan-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+.plan-options .button-outline {
+  flex: 1 1 auto;
+  text-align: center;
+  background: transparent;
+  color: var(--muted);
+}
+
+/* --------------------------------------------------------------- sheets */
+
+.overlay-body.is-top {
+  justify-content: flex-start;
+}
+
+.sheet {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sheet-title {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 1.2;
+}
+
+.sheet-hint {
+  margin-top: -8px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.choice {
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: background var(--fade), border-color var(--fade);
+}
+
+.choice.is-chosen {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.field {
+  display: block;
+}
+
+.field .label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px; /* 16px stops iOS zooming the page on focus */
+  resize: vertical;
+}
+
+/* -------------------------------------------------------------- history */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+.grid-tile {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: var(--line);
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.grid-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.empty {
+  margin: auto;
+  color: var(--muted);
+  text-align: center;
+  padding: 0 var(--gutter);
+}
+
+/* -------------------------------------------------------------- overlays */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  animation: fade var(--fade) ease-out both;
+}
+
+.overlay.is-black {
+  background: #000;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.overlay-body {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: calc(env(safe-area-inset-top) + 16px) var(--gutter) 8px;
+  overflow: auto;
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.overlay-actions {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 8px var(--gutter) calc(12px + env(safe-area-inset-bottom));
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 62vh;
+  border-radius: 14px;
+  object-fit: contain;
+}
+
+/* Polaroid-style frame for the celebration. */
+.polaroid {
+  background: #fff;
+  padding: 12px 12px 48px;
+  border-radius: 6px;
+  box-shadow: 0 14px 34px rgb(0 0 0 / 0.18);
+  transform: rotate(-1.5deg);
+  animation: pop 420ms cubic-bezier(0.2, 0.8, 0.3, 1.1) both;
+}
+
+.polaroid img {
+  width: 100%;
+  max-height: 52vh;
+  object-fit: cover;
+  background: #eee;
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: rotate(-1.5deg) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(-1.5deg) scale(1);
+  }
+}
+
+.celebration-frame {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 26px;
+}
+
+.celebration-line {
+  color: var(--muted);
+}
+
+#confetti {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 25;
+}
+
+.spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2.5px solid color-mix(in srgb, var(--ink) 25%, transparent);
+  border-top-color: var(--ink);
+  animation: spin 700ms linear infinite;
+}
+
+.button-primary .spinner {
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.error {
+  margin-top: 12px;
+  color: var(--accent);
+  font-size: 15px;
+  text-align: center;
+}
+
+/* ---------------------------------------------------------- photo viewer */
+
+.viewer-track {
+  flex: 1 1 auto;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.viewer-track::-webkit-scrollbar {
+  display: none;
+}
+
+.viewer-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.viewer-slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.viewer-close {
+  position: absolute;
+  top: calc(env(safe-area-inset-top) + 8px);
+  right: 8px;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.14);
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+}
+
+/* ---------------------------------------------------------------- install */
+
+.install-gate {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: calc(env(safe-area-inset-top) + 48px) var(--gutter)
+    calc(32px + env(safe-area-inset-bottom));
+  text-align: left;
+}
+
+.install-logo {
+  height: 34px;
+  width: auto;
+  margin: 0 auto 28px;
+}
+
+.install-line {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 1.25;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.install-steps h2 {
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.install-steps ol {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  padding: 16px 16px 16px 36px;
+}
+
+.install-actions {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.install-actions .button-primary {
+  max-width: none;
+}
+
+.install-hint {
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ------------------------------------------------------------------ admin */
+
+.admin {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: calc(env(safe-area-inset-top) + 16px) var(--gutter) 24px;
+  overflow: auto;
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.admin h2 {
+  font-family: var(--display);
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.admin h3 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  margin: 20px 0 8px;
+}
+
+.admin dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  font-size: 15px;
+}
+
+.admin dt {
+  color: var(--muted);
+}
+
+.admin dd {
+  margin: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.admin ul {
+  font-size: 15px;
+}
+
+.admin-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.admin-problem {
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 18%, var(--surface));
+  border: 1px solid var(--accent);
+  padding: 12px;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="month"],
+input[type="number"] {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px; /* 16px stops iOS zooming the page on focus */
+}
+
+.admin-note {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* --------------------------------------------------------- reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
